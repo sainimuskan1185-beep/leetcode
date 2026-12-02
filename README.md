@@ -6,6 +6,7 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
@@ -15,12 +16,14 @@
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/sainimuskan1185-beep/leetcode/tree/master/2235-add-two-integers) |
 ## Hash Table
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Counting
 |  |
@@ -30,6 +33,7 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -39,4 +43,12 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0125-valid-palindrome) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
