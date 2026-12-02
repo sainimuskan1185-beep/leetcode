@@ -9,6 +9,7 @@
 | [0238-product-of-array-except-self](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0283-move-zeroes) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1929-concatenation-of-array](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1929-concatenation-of-array) |
 ## Dynamic Programming
@@ -19,6 +20,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/sainimuskan1185-beep/leetcode/tree/master/2235-add-two-integers) |
 ## Hash Table
