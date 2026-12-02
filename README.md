@@ -6,6 +6,7 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -51,4 +52,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0268-missing-number) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
