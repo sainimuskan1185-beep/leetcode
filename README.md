@@ -6,6 +6,7 @@
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+| [0283-move-zeroes](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 ## Dynamic Programming
 |  |
@@ -29,4 +30,8 @@
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0217-contains-duplicate) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/sainimuskan1185-beep/leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
