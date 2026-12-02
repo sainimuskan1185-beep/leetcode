@@ -26,6 +26,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/sainimuskan1185-beep/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2235-add-two-integers](https://github.com/sainimuskan1185-beep/leetcode/tree/master/2235-add-two-integers) |
+| [2469-convert-the-temperature](https://github.com/sainimuskan1185-beep/leetcode/tree/master/2469-convert-the-temperature) |
 ## Hash Table
 |  |
 | ------- |
